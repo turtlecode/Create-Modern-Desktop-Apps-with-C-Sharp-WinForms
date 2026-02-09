@@ -1,0 +1,14 @@
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\bin\Debug\net10.0-windows\02-ButtonClickExample.exe
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\bin\Debug\net10.0-windows\02-ButtonClickExample.deps.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\bin\Debug\net10.0-windows\02-ButtonClickExample.runtimeconfig.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\bin\Debug\net10.0-windows\02-ButtonClickExample.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\bin\Debug\net10.0-windows\02-ButtonClickExample.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\02-ButtonClickExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\02-ButtonClickExample.AssemblyInfoInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\02-ButtonClickExample.AssemblyInfo.cs
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\02-ButtonClickExample.csproj.CoreCompileInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\02-ButtonClickExample.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\refint\02-ButtonClickExample.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\02-ButtonClickExample.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\02-ButtonClickExample.genruntimeconfig.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\02-ButtonClickExample\obj\Debug\net10.0-windows\ref\02-ButtonClickExample.dll

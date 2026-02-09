@@ -1,0 +1,14 @@
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\bin\Debug\net10.0-windows\00-MyFirstWindow.exe
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\bin\Debug\net10.0-windows\00-MyFirstWindow.deps.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\bin\Debug\net10.0-windows\00-MyFirstWindow.runtimeconfig.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\bin\Debug\net10.0-windows\00-MyFirstWindow.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\bin\Debug\net10.0-windows\00-MyFirstWindow.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\00-MyFirstWindow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\00-MyFirstWindow.AssemblyInfoInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\00-MyFirstWindow.AssemblyInfo.cs
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\00-MyFirstWindow.csproj.CoreCompileInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\00-MyFirstWindow.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\refint\00-MyFirstWindow.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\00-MyFirstWindow.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\00-MyFirstWindow.genruntimeconfig.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\00-MyFirstWindow\obj\Debug\net10.0-windows\ref\00-MyFirstWindow.dll

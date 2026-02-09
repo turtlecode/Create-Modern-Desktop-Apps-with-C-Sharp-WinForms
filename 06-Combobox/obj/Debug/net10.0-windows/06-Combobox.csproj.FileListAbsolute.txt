@@ -1,0 +1,14 @@
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\bin\Debug\net10.0-windows\06-Combobox.exe
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\bin\Debug\net10.0-windows\06-Combobox.deps.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\bin\Debug\net10.0-windows\06-Combobox.runtimeconfig.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\bin\Debug\net10.0-windows\06-Combobox.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\bin\Debug\net10.0-windows\06-Combobox.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\06-Combobox.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\06-Combobox.AssemblyInfoInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\06-Combobox.AssemblyInfo.cs
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\06-Combobox.csproj.CoreCompileInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\06-Combobox.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\refint\06-Combobox.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\06-Combobox.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\06-Combobox.genruntimeconfig.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\06-Combobox\obj\Debug\net10.0-windows\ref\06-Combobox.dll

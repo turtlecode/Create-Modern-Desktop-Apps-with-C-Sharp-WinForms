@@ -1,0 +1,14 @@
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\bin\Debug\net10.0-windows\04-RadioButton.exe
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\bin\Debug\net10.0-windows\04-RadioButton.deps.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\bin\Debug\net10.0-windows\04-RadioButton.runtimeconfig.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\bin\Debug\net10.0-windows\04-RadioButton.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\bin\Debug\net10.0-windows\04-RadioButton.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\04-RadioButton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\04-RadioButton.AssemblyInfoInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\04-RadioButton.AssemblyInfo.cs
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\04-RadioButton.csproj.CoreCompileInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\04-RadioButton.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\refint\04-RadioButton.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\04-RadioButton.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\04-RadioButton.genruntimeconfig.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\04-RadioButton\obj\Debug\net10.0-windows\ref\04-RadioButton.dll

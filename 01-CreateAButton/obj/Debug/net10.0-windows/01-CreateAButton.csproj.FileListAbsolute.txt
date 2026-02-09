@@ -1,0 +1,14 @@
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\bin\Debug\net10.0-windows\01-CreateAButton.exe
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\bin\Debug\net10.0-windows\01-CreateAButton.deps.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\bin\Debug\net10.0-windows\01-CreateAButton.runtimeconfig.json
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\bin\Debug\net10.0-windows\01-CreateAButton.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\bin\Debug\net10.0-windows\01-CreateAButton.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\01-CreateAButton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\01-CreateAButton.AssemblyInfoInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\01-CreateAButton.AssemblyInfo.cs
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\01-CreateAButton.csproj.CoreCompileInputs.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\01-CreateAButton.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\refint\01-CreateAButton.dll
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\01-CreateAButton.pdb
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\01-CreateAButton.genruntimeconfig.cache
+C:\Users\turtlecode\Desktop\CS_PROJECT\01-CreateAButton\obj\Debug\net10.0-windows\ref\01-CreateAButton.dll
